@@ -1,8 +1,16 @@
-# ViT-MNIST
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="ViT-MNIST: a Vision Transformer written from scratch in PyTorch, 97.4% test accuracy on MNIST." src=".github/readme/hero-light.svg">
+</picture>
 
 A Vision Transformer written from scratch in PyTorch and trained on MNIST.
 
 ## Model
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/model-dark.svg">
+  <img alt="The model: 16 patches of 7 by 7 pixels per image, 8 encoder layers, 4 attention heads, width 64." src=".github/readme/model-light.svg">
+</picture>
 
 - 28×28 images cut into 7×7 patches with `nn.Unfold` (16 patches per image).
 - Learnable positional encodings.
